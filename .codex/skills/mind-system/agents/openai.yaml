@@ -1,0 +1,6 @@
+interface:
+  display_name: "心智系统"
+  short_description: "应用人与 AI 协同文明框架"
+  default_prompt: "使用 $mind-system，从生命中心的文明框架评估这个 AI 想法。"
+policy:
+  allow_implicit_invocation: true
